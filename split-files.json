@@ -1,0 +1,17 @@
+{
+  "StreamingAssets/Sounds/24000/core.flac.bytes": {
+    "parts": 2,
+    "size": 37841611,
+    "type": "application/octet-stream"
+  },
+  "StreamingAssets/Sounds/44100/core.flac.bytes": {
+    "parts": 3,
+    "size": 58244724,
+    "type": "application/octet-stream"
+  },
+  "StreamingAssets/Sounds/48000/core.flac.bytes": {
+    "parts": 4,
+    "size": 62275822,
+    "type": "application/octet-stream"
+  }
+}

@@ -1,0 +1,132 @@
+{
+"files": [
+{
+"path": "Atlases/desktop/1200/fonts-0_rle.bytes",
+"size": 2214450
+},
+{
+"path": "Atlases/desktop/1200/fonts-1_rle.bytes",
+"size": 1907175
+},
+{
+"path": "Atlases/desktop/1440/fonts-0_rle.bytes",
+"size": 1757008
+},
+{
+"path": "Atlases/desktop/1440/fonts-1_rle.bytes",
+"size": 2640165
+},
+{
+"path": "Atlases/desktop/1440/fonts-2_rle.bytes",
+"size": 902988
+},
+{
+"path": "Atlases/desktop/2133/fonts-0_rle.bytes",
+"size": 1180274
+},
+{
+"path": "Atlases/desktop/2133/fonts-1_rle.bytes",
+"size": 1207454
+},
+{
+"path": "Atlases/desktop/2133/fonts-2_rle.bytes",
+"size": 1929882
+},
+{
+"path": "Atlases/desktop/2133/fonts-3_rle.bytes",
+"size": 2394606
+},
+{
+"path": "Atlases/desktop/2133/fonts-4_rle.bytes",
+"size": 1785671
+},
+{
+"path": "Atlases/desktop/2400/fonts-0_rle.bytes",
+"size": 981538
+},
+{
+"path": "Atlases/desktop/2400/fonts-1_rle.bytes",
+"size": 1041746
+},
+{
+"path": "Atlases/desktop/2400/fonts-2_rle.bytes",
+"size": 1478466
+},
+{
+"path": "Atlases/desktop/2400/fonts-3_rle.bytes",
+"size": 1779052
+},
+{
+"path": "Atlases/desktop/2400/fonts-4_rle.bytes",
+"size": 2239875
+},
+{
+"path": "Atlases/desktop/2400/fonts-5_rle.bytes",
+"size": 1938312
+},
+{
+"path": "Atlases/desktop/2400/fonts-6_rle.bytes",
+"size": 541660
+},
+{
+"path": "Atlases/desktop/800/fonts-0_rle.bytes",
+"size": 2392665
+},
+{
+"path": "Atlases/desktop/hd/fonts-0_rle.bytes",
+"size": 1182259
+},
+{
+"path": "Atlases/desktop/hd/fonts-1_rle.bytes",
+"size": 1420268
+},
+{
+"path": "Atlases/desktop/hd/fonts-2_rle.bytes",
+"size": 2031105
+},
+{
+"path": "Atlases/desktop/hd/fonts-3_rle.bytes",
+"size": 2474914
+},
+{
+"path": "Atlases/desktop/hd/fonts-4_rle.bytes",
+"size": 1132509
+},
+{
+"path": "Atlases/desktop/sd/fonts-0_rle.bytes",
+"size": 2594140
+},
+{
+"path": "Atlases/desktop/sd/fonts-1_rle.bytes",
+"size": 704736
+},
+{
+"path": "Atlases/sprites_rle.bytes",
+"size": 715460
+},
+{
+"path": "Atlases/tv/1440/fonts-0_rle.bytes",
+"size": 1757008
+},
+{
+"path": "Atlases/tv/1440/fonts-1_rle.bytes",
+"size": 2640165
+},
+{
+"path": "Atlases/tv/1440/fonts-2_rle.bytes",
+"size": 902988
+},
+{
+"path": "Icons/icons.bytes",
+"size": 121148
+},
+{
+"path": "port-fs-index.json",
+"size": 2170
+},
+{
+"path": "ripkit_preload.txt",
+"size": 2466
+}
+]
+}
